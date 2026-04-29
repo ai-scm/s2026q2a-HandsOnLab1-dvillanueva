@@ -1,0 +1,70 @@
+[
+  {
+    "Name": "user_id",
+    "Type": "string"
+  },
+  {
+    "Name": "name",
+    "Type": "string"
+  },
+  {
+    "Name": "country",
+    "Type": "string"
+  },
+  {
+    "Name": "city",
+    "Type": "string"
+  },
+  {
+    "Name": "role",
+    "Type": "string"
+  },
+  {
+    "Name": "department",
+    "Type": "string"
+  },
+  {
+    "Name": "education",
+    "Type": "string"
+  },
+  {
+    "Name": "age",
+    "Type": "string"
+  },
+  {
+    "Name": "gender",
+    "Type": "string"
+  },
+  {
+    "Name": "marital_status",
+    "Type": "string"
+  },
+  {
+    "Name": "experience_years",
+    "Type": "string"
+  },
+  {
+    "Name": "skills",
+    "Type": "string"
+  },
+  {
+    "Name": "languages",
+    "Type": "string"
+  },
+  {
+    "Name": "hobbies",
+    "Type": "string"
+  },
+  {
+    "Name": "salary",
+    "Type": "string"
+  },
+  {
+    "Name": "email",
+    "Type": "string"
+  },
+  {
+    "Name": "phone",
+    "Type": "string"
+  }
+]
